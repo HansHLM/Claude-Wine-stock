@@ -11,6 +11,7 @@
   },
   "devDependencies": {
     "@nuxt/fonts": "^0.10.3",
+    "netlify-cli": "^26.1.0",
     "nuxt": "^3.14.1592",
     "vue": "^3.5.13",
     "vue-router": "^4.5.0"
